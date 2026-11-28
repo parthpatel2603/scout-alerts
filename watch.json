@@ -84,9 +84,10 @@
    "price": 185000,
    "first_price": 199999,
    "first_seen": "2026-07-16",
-   "status": "active",
+   "status": "sold",
    "dom": 357,
-   "dropped": "2026-09-29"
+   "dropped": "2026-09-29",
+   "sold_price": 160000
   },
   "https://www.realtor.com/realestateandhomes-detail/1051-Site-Dr-Spc-21_Brea_CA_92821_M97785-47720": {
    "price": 410000,
@@ -1106,12 +1107,12 @@
    "sold_price": 525000
   },
   "https://www.realtor.com/realestateandhomes-detail/1082-Fremont-St_Pomona_CA_91766_M13358-55843": {
-   "price": 649000,
+   "price": 648000,
    "first_price": 720000,
    "first_seen": "2026-07-16",
    "status": "active",
    "dom": 151,
-   "dropped": "2026-11-03"
+   "dropped": "2026-11-28"
   },
   "https://www.realtor.com/realestateandhomes-detail/1551-Stratus-Dr_Pomona_CA_91768_M93950-57894": {
    "price": 559000,
