@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-11-28T14:57:30.854937",
+ "last_email": "2026-11-29T14:54:47.576191",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -3123,12 +3123,13 @@
    "dom": 63
   },
   "https://www.realtor.com/realestateandhomes-detail/1051-Site-Dr-Spc-102_Brea_CA_92821_M12541-90296": {
-   "price": 275000,
+   "price": 249000,
    "first_price": 275000,
    "first_seen": "2026-09-29",
    "last_seen": "2026-11-29",
    "status": "active",
-   "dom": 11
+   "dom": 11,
+   "dropped": "2026-11-29"
   },
   "https://www.realtor.com/realestateandhomes-detail/1414-W-Central-Ave-Spc-89_Brea_CA_92821_M20456-93021": {
    "price": 269000,
