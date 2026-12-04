@@ -1748,9 +1748,10 @@
    "price": 625000,
    "first_price": 699999,
    "first_seen": "2026-08-03",
-   "status": "active",
+   "status": "sold",
    "dom": 123,
-   "dropped": "2026-09-13"
+   "dropped": "2026-09-13",
+   "sold_price": 505000
   },
   "https://www.realtor.com/realestateandhomes-detail/2219-Concord-Ave_Pomona_CA_91768_M14327-47293": {
    "price": 599900,
