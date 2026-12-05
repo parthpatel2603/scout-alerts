@@ -3662,9 +3662,9 @@
    "price": 495000,
    "first_price": 495000,
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-26",
-   "status": "off_market",
-   "dom": 27
+   "last_seen": "2026-12-05",
+   "status": "active",
+   "dom": 36
   },
   "https://www.realtor.com/realestateandhomes-detail/1341-S-Bender-Ave_Glendora_CA_91740_M22065-29100": {
    "price": 739000,
@@ -3797,7 +3797,7 @@
    "dom": 19
   },
   "https://www.realtor.com/realestateandhomes-detail/5650-Cedarglen-Dr_Azusa_CA_91702_M17233-76155": {
-   "price": 599900,
+   "price": 599800,
    "first_price": 600000,
    "first_seen": "2026-11-07",
    "last_seen": "2026-12-05",
