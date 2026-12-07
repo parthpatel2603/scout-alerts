@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-05T00:31:46.635136",
+ "last_email": "2026-12-07T10:53:08.467373",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -4142,6 +4142,14 @@
    "last_seen": "2026-12-07",
    "status": "active",
    "dom": 93
+  },
+  "https://www.realtor.com/realestateandhomes-detail/531-Forest-Lake-Dr_Brea_CA_92821_M22001-73132": {
+   "price": 275000,
+   "first_price": 275000,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []
