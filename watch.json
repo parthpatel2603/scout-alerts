@@ -3284,8 +3284,9 @@
    "price": 650000,
    "first_price": 650000,
    "first_seen": "2026-11-02",
-   "status": "active",
-   "dom": 36
+   "status": "sold",
+   "dom": 36,
+   "sold_price": 710000
   },
   "https://www.realtor.com/realestateandhomes-detail/4445-Monte-Verde-Ave_Pomona_CA_91766_M27973-25346": {
    "price": 699000,
@@ -3684,6 +3685,13 @@
    "first_seen": "2026-12-08",
    "status": "active",
    "dom": 1
+  },
+  "https://www.realtor.com/realestateandhomes-detail/6219-Ritter-Path_Chino-Hills_CA_91709_M17524-90028": {
+   "price": 740000,
+   "first_price": 740000,
+   "first_seen": "2026-12-08",
+   "status": "active",
+   "dom": 0
   }
  }
 }

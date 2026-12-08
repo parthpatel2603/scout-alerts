@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-08T01:06:22.743386",
+ "last_email": "2026-12-08T12:43:27.056729",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -3706,8 +3706,9 @@
    "first_price": 650000,
    "first_seen": "2026-11-02",
    "last_seen": "2026-12-08",
-   "status": "active",
-   "dom": 36
+   "status": "sold",
+   "dom": 36,
+   "sold_price": 710000
   },
   "https://www.realtor.com/realestateandhomes-detail/4445-Monte-Verde-Ave_Pomona_CA_91766_M27973-25346": {
    "price": 699000,
@@ -4162,6 +4163,14 @@
    "last_seen": "2026-12-08",
    "status": "active",
    "dom": 1
+  },
+  "https://www.realtor.com/realestateandhomes-detail/6219-Ritter-Path_Chino-Hills_CA_91709_M17524-90028": {
+   "price": 740000,
+   "first_price": 740000,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []
