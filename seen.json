@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-09T00:30:49.041062",
+ "last_email": "2026-12-09T14:06:56.806406",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -435,13 +435,13 @@
    "dropped": "2026-10-29"
   },
   "https://www.realtor.com/realestateandhomes-detail/1441-Paso-Real-Ave-Spc-21_Rowland-Heights_CA_91748_M91966-59939": {
-   "price": 168000,
+   "price": 158880,
    "first_price": 188000,
    "first_seen": "2026-07-16",
    "last_seen": "2026-12-09",
    "status": "active",
    "dom": 209,
-   "dropped": "2026-08-13"
+   "dropped": "2026-12-09"
   },
   "https://www.realtor.com/realestateandhomes-detail/1441-Paso-Real-Ave-Spc-312_Rowland-Heights_CA_91748_M93957-42260": {
    "price": 195000,
@@ -3267,13 +3267,13 @@
    "sold_price": 703000
   },
   "https://www.realtor.com/realestateandhomes-detail/1187-Morning-Sun-Dr_Pomona_CA_91767_M29362-66659": {
-   "price": 615000,
+   "price": 605000,
    "first_price": 625000,
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-09",
    "status": "active",
    "dom": 67,
-   "dropped": "2026-11-30"
+   "dropped": "2026-12-09"
   },
   "https://www.realtor.com/realestateandhomes-detail/1081-W-Arrow-Hwy-Spc-45_Azusa_CA_91702_M95345-03790": {
    "price": 158000,
@@ -4205,6 +4205,22 @@
    "last_seen": "2026-12-09",
    "status": "active",
    "dom": 1
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5700-Carbon-Canyon-Rd-Spc-8_Brea_CA_92823_M24482-90968": {
+   "price": 195000,
+   "first_price": 195000,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "active",
+   "dom": 0
+  },
+  "https://www.realtor.com/realestateandhomes-detail/132-Eseverri-Ln_La-Habra_CA_90631_M18851-41314": {
+   "price": 699000,
+   "first_price": 699000,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []
