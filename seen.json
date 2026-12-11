@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-11T00:59:01.497634",
+ "last_email": "2026-12-11T17:30:41.134997",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -1273,9 +1273,10 @@
    "first_price": 729888,
    "first_seen": "2026-07-16",
    "last_seen": "2026-12-11",
-   "status": "active",
+   "status": "sold",
    "dom": 127,
-   "dropped": "2026-10-01"
+   "dropped": "2026-10-01",
+   "sold_price": 706000
   },
   "https://www.realtor.com/realestateandhomes-detail/301-E-Foothill-Blvd-Spc-101_Pomona_CA_91767_M93791-49521": {
    "price": 250000,
@@ -1361,9 +1362,9 @@
    "price": 639000,
    "first_price": 699000,
    "first_seen": "2026-07-16",
-   "last_seen": "2026-11-30",
-   "status": "off_market",
-   "dom": 173,
+   "last_seen": "2026-12-11",
+   "status": "active",
+   "dom": 184,
    "dropped": "2026-10-28"
   },
   "https://www.realtor.com/realestateandhomes-detail/1700-S-Glendora-Ave-Spc-9_Glendora_CA_91740_M11754-10918": {
@@ -2934,9 +2935,10 @@
    "price": 455000,
    "first_price": 455000,
    "first_seen": "2026-09-17",
-   "last_seen": "2026-11-07",
-   "status": "off_market",
-   "dom": 51
+   "last_seen": "2026-12-11",
+   "status": "sold",
+   "dom": 51,
+   "sold_price": 435500
   },
   "https://www.realtor.com/realestateandhomes-detail/184-Ford-Ave_Pomona_CA_91768_M16318-96490": {
    "price": 720000,
@@ -4239,6 +4241,30 @@
    "last_seen": "2026-12-11",
    "status": "active",
    "dom": 1
+  },
+  "https://www.realtor.com/realestateandhomes-detail/817-E-Pasadena-St_Pomona_CA_91767_M26653-29714": {
+   "price": 777000,
+   "first_price": 777000,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": "active",
+   "dom": 56
+  },
+  "https://www.realtor.com/realestateandhomes-detail/754-Mayfair-Ave_Pomona_CA_91766_M14464-23894": {
+   "price": 674999,
+   "first_price": 674999,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": "active",
+   "dom": 0
+  },
+  "https://www.realtor.com/realestateandhomes-detail/710-Invergarry-St_Glendora_CA_91741_M20027-58927": {
+   "price": 778800,
+   "first_price": 778800,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []
