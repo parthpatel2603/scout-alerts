@@ -3214,8 +3214,9 @@
    "price": 788000,
    "first_price": 788000,
    "first_seen": "2026-10-29",
-   "status": "active",
-   "dom": 48
+   "status": "sold",
+   "dom": 48,
+   "sold_price": 780000
   },
   "https://www.realtor.com/realestateandhomes-detail/15805-Clarkgrove-St_Hacienda-Heights_CA_91745_M20867-87329": {
    "price": 588800,
@@ -3280,8 +3281,8 @@
    "price": 655000,
    "first_price": 655000,
    "first_seen": "2026-10-31",
-   "status": "off_market",
-   "dom": 20
+   "status": "active",
+   "dom": 48
   },
   "https://www.realtor.com/realestateandhomes-detail/907-S-Danehurst-Ave_Glendora_CA_91740_M22078-70674": {
    "price": 748000,
@@ -3369,8 +3370,9 @@
    "price": 789000,
    "first_price": 789000,
    "first_seen": "2026-11-06",
-   "status": "active",
-   "dom": 40
+   "status": "sold",
+   "dom": 40,
+   "sold_price": 790000
   },
   "https://www.realtor.com/realestateandhomes-detail/6003-N-Goodway-Dr_Azusa_CA_91702_M18935-32449": {
    "price": 725000,
@@ -3380,7 +3382,7 @@
    "dom": 19
   },
   "https://www.realtor.com/realestateandhomes-detail/5650-Cedarglen-Dr_Azusa_CA_91702_M17233-76155": {
-   "price": 599650,
+   "price": 599550,
    "first_price": 600000,
    "first_seen": "2026-11-07",
    "status": "active",
@@ -3844,6 +3846,13 @@
   "https://www.realtor.com/realestateandhomes-detail/1028-Airshire-Ln_Pomona_CA_91766_M28187-90865": {
    "price": 700000,
    "first_price": 700000,
+   "first_seen": "2026-12-16",
+   "status": "active",
+   "dom": 0
+  },
+  "https://www.realtor.com/realestateandhomes-detail/310-N-San-Gabriel-Ave_Azusa_CA_91702_M12462-60293": {
+   "price": 528888,
+   "first_price": 528888,
    "first_seen": "2026-12-16",
    "status": "active",
    "dom": 0
