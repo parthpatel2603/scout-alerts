@@ -3373,9 +3373,9 @@
    "price": 699000,
    "first_price": 699000,
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-11",
-   "status": "off_market",
-   "dom": 61
+   "last_seen": "2026-12-17",
+   "status": "active",
+   "dom": 0
   },
   "https://www.realtor.com/realestateandhomes-detail/1250-Murchison-Ave_Pomona_CA_91768_M15944-44218": {
    "price": 699999,
