@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-18T01:10:18.944696",
+ "last_email": "2026-12-18T07:39:55.179182",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -4360,6 +4360,14 @@
    "last_seen": "2026-12-18",
    "status": "active",
    "dom": 2
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5014-Fauna-St_Montclair_CA_91763_M25284-14305": {
+   "price": 650000,
+   "first_price": 650000,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []

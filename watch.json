@@ -3860,6 +3860,13 @@
    "first_seen": "2026-12-16",
    "status": "active",
    "dom": 2
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5014-Fauna-St_Montclair_CA_91763_M25284-14305": {
+   "price": 650000,
+   "first_price": 650000,
+   "first_seen": "2026-12-18",
+   "status": "active",
+   "dom": 0
   }
  }
 }
