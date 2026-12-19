@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-19T00:59:28.488952",
+ "last_email": "2026-12-19T22:43:36.751647",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -2964,13 +2964,13 @@
    "dom": 93
   },
   "https://www.realtor.com/realestateandhomes-detail/8826-Banyan_Montclair_CA_91763_M26605-09992": {
-   "price": 684000,
+   "price": 670000,
    "first_price": 698000,
    "first_seen": "2026-09-18",
    "last_seen": "2026-12-19",
    "status": "active",
    "dom": 93,
-   "dropped": "2026-11-20"
+   "dropped": "2026-12-19"
   },
   "https://www.realtor.com/realestateandhomes-detail/16795-Bear-Creek-Ave_Chino-Hills_CA_91709_M18879-13179": {
    "price": 715000,
@@ -3118,9 +3118,10 @@
    "price": 679900,
    "first_price": 679900,
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-16",
-   "status": "off_market",
-   "dom": 82
+   "last_seen": "2026-12-19",
+   "status": "sold",
+   "dom": 82,
+   "sold_price": 680000
   },
   "https://www.realtor.com/realestateandhomes-detail/1281-Colony-Dr_Pomona_CA_91766_M13862-02131": {
    "price": 699000,

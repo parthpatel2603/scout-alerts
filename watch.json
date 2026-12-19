@@ -2631,12 +2631,12 @@
    "dom": 93
   },
   "https://www.realtor.com/realestateandhomes-detail/8826-Banyan_Montclair_CA_91763_M26605-09992": {
-   "price": 684000,
+   "price": 670000,
    "first_price": 698000,
    "first_seen": "2026-09-18",
    "status": "active",
    "dom": 93,
-   "dropped": "2026-11-20"
+   "dropped": "2026-12-19"
   },
   "https://www.realtor.com/realestateandhomes-detail/16795-Bear-Creek-Ave_Chino-Hills_CA_91709_M18879-13179": {
    "price": 715000,
@@ -2768,8 +2768,9 @@
    "price": 679900,
    "first_price": 679900,
    "first_seen": "2026-09-25",
-   "status": "off_market",
-   "dom": 82
+   "status": "sold",
+   "dom": 82,
+   "sold_price": 680000
   },
   "https://www.realtor.com/realestateandhomes-detail/1281-Colony-Dr_Pomona_CA_91766_M13862-02131": {
    "price": 699000,
