@@ -110,9 +110,10 @@
    "price": 238000,
    "first_price": 258000,
    "first_seen": "2026-07-16",
-   "status": "active",
+   "status": "sold",
    "dom": 257,
-   "dropped": "2026-08-26"
+   "dropped": "2026-08-26",
+   "sold_price": 225000
   },
   "https://www.realtor.com/realestateandhomes-detail/1051-Site-Dr-Spc-281_Brea_CA_92821_M14483-59949": {
    "price": 439000,
