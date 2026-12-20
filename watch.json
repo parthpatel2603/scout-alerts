@@ -3691,11 +3691,12 @@
    "dom": 17
   },
   "https://www.realtor.com/realestateandhomes-detail/765-N-Currier-St_Pomona_CA_91768_M16708-39400": {
-   "price": 729000,
+   "price": 699999,
    "first_price": 729000,
    "first_seen": "2026-12-04",
    "status": "active",
-   "dom": 106
+   "dom": 106,
+   "dropped": "2026-12-20"
   },
   "https://www.realtor.com/realestateandhomes-detail/531-Forest-Lake-Dr_Brea_CA_92821_M22001-73132": {
    "price": 275000,
