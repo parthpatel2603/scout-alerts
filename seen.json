@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-21T03:39:43.564982",
+ "last_email": "2026-12-21T20:42:36.646457",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -1512,12 +1512,13 @@
    "dropped": "2026-10-22"
   },
   "https://www.realtor.com/realestateandhomes-detail/936-N-Enid-Ave_Azusa_CA_91702_M10986-87161": {
-   "price": 715000,
+   "price": 699000,
    "first_price": 715000,
    "first_seen": "2026-07-16",
    "last_seen": "2026-12-21",
    "status": "active",
-   "dom": 290
+   "dom": 290,
+   "dropped": "2026-12-21"
   },
   "https://www.realtor.com/realestateandhomes-detail/5717-N-Hanlin-Ave_Azusa_CA_91702_M18637-94227": {
    "price": 779900,
