@@ -3266,8 +3266,8 @@
    "price": 495000,
    "first_price": 495000,
    "first_seen": "2026-10-31",
-   "status": "off_market",
-   "dom": 39
+   "status": "active",
+   "dom": 52
   },
   "https://www.realtor.com/realestateandhomes-detail/1341-S-Bender-Ave_Glendora_CA_91740_M22065-29100": {
    "price": 739000,
