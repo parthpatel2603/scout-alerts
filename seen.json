@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-22T02:59:05.280601",
+ "last_email": "2026-12-22T10:57:45.510676",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -4391,6 +4391,22 @@
    "last_seen": "2026-12-22",
    "status": "active",
    "dom": 4
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1041-N-Dudley-St_Pomona_CA_91768_M15964-19313": {
+   "price": 649900,
+   "first_price": 649900,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "active",
+   "dom": 0
+  },
+  "https://www.realtor.com/realestateandhomes-detail/834-Buena-Vista-Ave_Pomona_CA_91766_M14352-81377": {
+   "price": 649900,
+   "first_price": 649900,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []
