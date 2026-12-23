@@ -3238,8 +3238,9 @@
    "price": 745000,
    "first_price": 745000,
    "first_seen": "2026-10-30",
-   "status": "active",
-   "dom": 55
+   "status": "sold",
+   "dom": 55,
+   "sold_price": 737000
   },
   "https://www.realtor.com/realestateandhomes-detail/1775-Calatina-Dr_Pomona_CA_91766_M12603-17777": {
    "price": 675000,
@@ -3916,6 +3917,13 @@
   "https://www.realtor.com/realestateandhomes-detail/1452-Yucca-Pl_Glendora_CA_91740_M26410-87255": {
    "price": 550000,
    "first_price": 550000,
+   "first_seen": "2026-12-23",
+   "status": "active",
+   "dom": 0
+  },
+  "https://www.realtor.com/realestateandhomes-detail/771-Clifton-St_La-Habra_CA_90631_M27910-35258": {
+   "price": 650000,
+   "first_price": 650000,
    "first_seen": "2026-12-23",
    "status": "active",
    "dom": 0
