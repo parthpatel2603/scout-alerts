@@ -903,9 +903,10 @@
    "price": 690000,
    "first_price": 709000,
    "first_seen": "2026-07-16",
-   "status": "active",
+   "status": "sold",
    "dom": 182,
-   "dropped": "2026-10-17"
+   "dropped": "2026-10-17",
+   "sold_price": 695000
   },
   "https://www.realtor.com/realestateandhomes-detail/402-E-Foothill-Blvd-Spc-59_Pomona_CA_91767_M96614-05191": {
    "price": 199999,
@@ -2357,11 +2358,11 @@
    "sold_price": 760000
   },
   "https://www.realtor.com/realestateandhomes-detail/1245-Ross-St_Pomona_CA_91767_M26700-99754": {
-   "price": 630000,
+   "price": 629500,
    "first_price": 645000,
    "first_seen": "2026-09-04",
-   "status": "off_market",
-   "dom": 98,
+   "status": "active",
+   "dom": 110,
    "dropped": "2026-10-21"
   },
   "https://www.realtor.com/realestateandhomes-detail/1116-Essex-St_Glendora_CA_91740_M23407-98291": {
@@ -3622,11 +3623,12 @@
    "dom": 144
   },
   "https://www.realtor.com/realestateandhomes-detail/1051-Site-Dr-Spc-142_Brea_CA_92821_M22745-27428": {
-   "price": 249999,
+   "price": 239999,
    "first_price": 249999,
    "first_seen": "2026-11-25",
    "status": "active",
-   "dom": 28
+   "dom": 28,
+   "dropped": "2026-12-23"
   },
   "https://www.realtor.com/realestateandhomes-detail/14518-Fairbury-St_Hacienda-Heights_CA_91745_M10099-87920": {
    "price": 750000,
@@ -3910,6 +3912,13 @@
    "first_seen": "2026-12-23",
    "status": "active",
    "dom": 88
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1452-Yucca-Pl_Glendora_CA_91740_M26410-87255": {
+   "price": 550000,
+   "first_price": 550000,
+   "first_seen": "2026-12-23",
+   "status": "active",
+   "dom": 0
   }
  }
 }
