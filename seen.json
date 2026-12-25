@@ -2389,9 +2389,9 @@
    "price": 699000,
    "first_price": 719900,
    "first_seen": "2026-08-21",
-   "last_seen": "2026-11-25",
-   "status": "off_market",
-   "dom": 96,
+   "last_seen": "2026-12-25",
+   "status": "active",
+   "dom": 126,
    "dropped": "2026-11-14"
   },
   "https://www.realtor.com/realestateandhomes-detail/714-Wagon-Wheel-Cir_Brea_CA_92821_M10442-55437": {
@@ -3456,9 +3456,10 @@
    "price": 675000,
    "first_price": 675000,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-23",
-   "status": "off_market",
-   "dom": 38
+   "last_seen": "2026-12-25",
+   "status": "sold",
+   "dom": 38,
+   "sold_price": 680000
   },
   "https://www.realtor.com/realestateandhomes-detail/637-S-Minnesota-Ave_Glendora_CA_91740_M24328-45168": {
    "price": 774900,
