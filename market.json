@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "window_days": 60,
  "cities": {
   "Brea": {
    "ppsf": 557,
-   "n": 41
+   "n": 42
   },
   "La Habra": {
    "ppsf": 562,
@@ -31,8 +31,8 @@
    "n": 69
   },
   "Pomona": {
-   "ppsf": 466,
-   "n": 74
+   "ppsf": 467,
+   "n": 75
   },
   "Glendora": {
    "ppsf": 512,
@@ -47,8 +47,8 @@
    "n": 42
   },
   "Montclair": {
-   "ppsf": 405,
-   "n": 15
+   "ppsf": 408,
+   "n": 16
   }
  }
 }
