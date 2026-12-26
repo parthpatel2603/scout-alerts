@@ -3929,6 +3929,13 @@
    "first_seen": "2026-12-23",
    "status": "active",
    "dom": 3
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1441-Paso-Real-Ave-Spc-26_Rowland-Heights_CA_91748_M26097-19693": {
+   "price": 160000,
+   "first_price": 160000,
+   "first_seen": "2026-12-26",
+   "status": "active",
+   "dom": 0
   }
  }
 }
