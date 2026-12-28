@@ -1338,9 +1338,10 @@
    "price": 249900,
    "first_price": 274000,
    "first_seen": "2026-07-16",
-   "status": "active",
+   "status": "sold",
    "dom": 68,
-   "dropped": "2026-10-22"
+   "dropped": "2026-10-22",
+   "sold_price": 333000
   },
   "https://www.realtor.com/realestateandhomes-detail/936-N-Enid-Ave_Azusa_CA_91702_M10986-87161": {
    "price": 685000,
