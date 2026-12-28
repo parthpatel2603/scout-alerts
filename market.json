@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "window_days": 60,
  "cities": {
   "Brea": {
-   "ppsf": 556,
-   "n": 39
+   "ppsf": 554,
+   "n": 38
   },
   "La Habra": {
    "ppsf": 565,
    "n": 37
   },
   "Diamond Bar": {
-   "ppsf": 501,
-   "n": 49
+   "ppsf": 499,
+   "n": 48
   },
   "Rowland Heights": {
    "ppsf": 506,
@@ -20,7 +20,7 @@
   },
   "Hacienda Heights": {
    "ppsf": 507,
-   "n": 56
+   "n": 55
   },
   "Walnut": {
    "ppsf": 568,
@@ -28,26 +28,26 @@
   },
   "Chino Hills": {
    "ppsf": 485,
-   "n": 67
+   "n": 63
   },
   "Pomona": {
-   "ppsf": 464,
-   "n": 71
+   "ppsf": 466,
+   "n": 70
   },
   "Glendora": {
    "ppsf": 510,
    "n": 54
   },
   "Azusa": {
-   "ppsf": 450,
-   "n": 52
+   "ppsf": 453,
+   "n": 51
   },
   "Claremont": {
-   "ppsf": 521,
-   "n": 38
+   "ppsf": 519,
+   "n": 37
   },
   "Montclair": {
-   "ppsf": 408,
+   "ppsf": 422,
    "n": 16
   }
  }
