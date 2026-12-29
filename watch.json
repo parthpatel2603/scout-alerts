@@ -1541,7 +1541,7 @@
    "first_seen": "2026-07-19",
    "status": "sold",
    "dom": 30,
-   "sold_price": 660000
+   "sold_price": 800000
   },
   "https://www.realtor.com/realestateandhomes-detail/1719-Westwood-Pl_Pomona_CA_91768_M16913-72934": {
    "price": 738000,
@@ -3959,6 +3959,20 @@
    "first_seen": "2026-12-29",
    "status": "active",
    "dom": 61
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2420-Oakland-Dr_La-Habra_CA_90631_M25781-72194": {
+   "price": 650000,
+   "first_price": 650000,
+   "first_seen": "2026-12-29",
+   "status": "active",
+   "dom": 0
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2510-W-Cajon-Dr_La-Habra_CA_90631_M28073-57741": {
+   "price": 790000,
+   "first_price": 790000,
+   "first_seen": "2026-12-29",
+   "status": "active",
+   "dom": 0
   }
  }
 }
