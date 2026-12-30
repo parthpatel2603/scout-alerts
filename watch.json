@@ -574,12 +574,12 @@
    "sold_price": 185000
   },
   "https://www.realtor.com/realestateandhomes-detail/15111-Pipeline-Ave-Spc-240_Chino-Hills_CA_91709_M12171-60912": {
-   "price": 335500,
+   "price": 329500,
    "first_price": 348000,
    "first_seen": "2026-07-16",
    "status": "active",
-   "dom": 182,
-   "dropped": "2026-12-22"
+   "dom": 0,
+   "dropped": "2026-12-30"
   },
   "https://www.realtor.com/realestateandhomes-detail/3495-Terrace-Dr_Chino-Hills_CA_91709_M17940-40270": {
    "price": 735000,
@@ -3927,7 +3927,7 @@
    "dom": 7
   },
   "https://www.realtor.com/realestateandhomes-detail/771-Clifton-St_La-Habra_CA_90631_M27910-35258": {
-   "price": 650000,
+   "price": 715000,
    "first_price": 650000,
    "first_seen": "2026-12-23",
    "status": "active",
