@@ -1,6 +1,6 @@
 {
  "backlog": [],
- "last_email": "2026-12-31T08:53:46.446759",
+ "last_email": "2026-12-31T17:40:17.905585",
  "tracked": {
   "https://www.realtor.com/realestateandhomes-detail/1509-Evans-Ave_Pomona_CA_91766_M28085-79997": {
    "price": 709000,
@@ -648,12 +648,12 @@
    "sold_price": 185000
   },
   "https://www.realtor.com/realestateandhomes-detail/15111-Pipeline-Ave-Spc-240_Chino-Hills_CA_91709_M12171-60912": {
-   "price": 329500,
+   "price": 335500,
    "first_price": 348000,
    "first_seen": "2026-07-16",
    "last_seen": "2026-12-31",
    "status": "active",
-   "dom": 1,
+   "dom": 183,
    "dropped": "2026-12-30"
   },
   "https://www.realtor.com/realestateandhomes-detail/3495-Terrace-Dr_Chino-Hills_CA_91709_M17940-40270": {
@@ -4488,6 +4488,14 @@
    "last_seen": "2026-12-31",
    "status": "active",
    "dom": 2
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5514-N-Fenimore-Ave_Azusa_CA_91702_M16616-26489": {
+   "price": 780000,
+   "first_price": 780000,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "active",
+   "dom": 0
   }
  },
  "drops": []
