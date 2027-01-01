@@ -3486,9 +3486,10 @@
    "first_price": 789000,
    "first_seen": "2026-10-22",
    "last_seen": "2027-01-01",
-   "status": "active",
+   "status": "sold",
    "dom": 185,
-   "dropped": "2026-11-05"
+   "dropped": "2026-11-05",
+   "sold_price": 750000
   },
   "https://www.realtor.com/realestateandhomes-detail/1001-W-Lambert-Rd-Spc-319_La-Habra_CA_90631_M96133-74887": {
    "price": 345995,
