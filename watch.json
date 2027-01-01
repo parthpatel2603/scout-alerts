@@ -1564,8 +1564,8 @@
    "price": 275000,
    "first_price": 310000,
    "first_seen": "2026-07-21",
-   "status": "off_market",
-   "dom": 141,
+   "status": "active",
+   "dom": 164,
    "dropped": "2026-11-12"
   },
   "https://www.realtor.com/realestateandhomes-detail/243-E-Harrison-Ave_Pomona_CA_91767_M18378-28089": {
@@ -3274,8 +3274,8 @@
    "price": 495000,
    "first_price": 495000,
    "first_seen": "2026-10-31",
-   "status": "off_market",
-   "dom": 53
+   "status": "active",
+   "dom": 63
   },
   "https://www.realtor.com/realestateandhomes-detail/1341-S-Bender-Ave_Glendora_CA_91740_M22065-29100": {
    "price": 739000,
