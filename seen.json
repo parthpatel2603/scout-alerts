@@ -3614,9 +3614,9 @@
    "price": 719000,
    "first_price": 719000,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
-   "status": "off_market",
-   "dom": 58
+   "last_seen": "2027-01-02",
+   "status": "active",
+   "dom": 65
   },
   "https://www.realtor.com/realestateandhomes-detail/1839-Miramar-St_Pomona_CA_91767_M25416-81316": {
    "price": 680000,
@@ -3924,8 +3924,9 @@
    "first_price": 780000,
    "first_seen": "2026-11-11",
    "last_seen": "2027-01-02",
-   "status": "active",
-   "dom": 52
+   "status": "sold",
+   "dom": 52,
+   "sold_price": 765000
   },
   "https://www.realtor.com/realestateandhomes-detail/821-S-Euclid-St_La-Habra_CA_90631_M28738-40182": {
    "price": 750000,
@@ -4016,9 +4017,9 @@
    "price": 525000,
    "first_price": 525000,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
-   "status": "off_market",
-   "dom": 14
+   "last_seen": "2027-01-02",
+   "status": "active",
+   "dom": 45
   },
   "https://www.realtor.com/realestateandhomes-detail/15050-Monte-Vista-Ave-Spc-44_Chino-Hills_CA_91709_M18391-32060": {
    "price": 199999,
@@ -4057,9 +4058,9 @@
    "price": 635000,
    "first_price": 635000,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
-   "status": "off_market",
-   "dom": 20
+   "last_seen": "2027-01-02",
+   "status": "active",
+   "dom": 44
   },
   "https://www.realtor.com/realestateandhomes-detail/10243-Saratoga-Ave_Montclair_CA_91763_M25629-59833": {
    "price": 689900,
